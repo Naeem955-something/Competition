@@ -15,6 +15,14 @@
 
 ---
 
+## 🎬 Demo Video
+
+https://github.com/user-attachments/assets/5ef43218-99db-49ee-8791-b0eb05327c91
+
+▶️ **[Download the video (MP4)](media/good_food_good_gut_showcase.mp4)**
+
+---
+
 ## 📐 Pipeline at a Glance
 
 ```mermaid
